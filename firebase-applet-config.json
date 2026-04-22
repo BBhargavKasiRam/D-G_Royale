@@ -1,0 +1,10 @@
+{
+  "projectId": "github-analyzer-project",
+  "appId": "1:592689812307:web:e7a068e98f0bd6e618c7a6",
+  "apiKey": "AIzaSyCYn-Qi0WIR-UpekKKNMW6hGs8qnHqRxjU",
+  "authDomain": "github-analyzer-project.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-bc70124b-3f9a-4ae7-b4f1-06a9854b7ce8",
+  "storageBucket": "github-analyzer-project.firebasestorage.app",
+  "messagingSenderId": "592689812307",
+  "measurementId": ""
+}

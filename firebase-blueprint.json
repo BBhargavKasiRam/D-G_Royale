@@ -1,0 +1,22 @@
+{
+  "entities": {
+    "GameSession": {
+      "title": "Game Session",
+      "description": "Stores final results of a finished game session.",
+      "type": "object",
+      "properties": {
+        "roomCode": { "type": "string" },
+        "winner": { "type": "string" },
+        "players": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["roomCode", "winner", "players", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/games/{gameId}": {
+      "schema": "GameSession",
+      "description": "Collection of completed game histories."
+    }
+  }
+}
