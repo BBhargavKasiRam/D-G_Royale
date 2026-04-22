@@ -1,0 +1,6 @@
+{
+  "name": "Draw & Guess Royale",
+  "description": "A real-time multiplayer drawing and guessing game similar to Skribbl.io. Feature-rich with Socket.IO, HTML5 Canvas, and persistent leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

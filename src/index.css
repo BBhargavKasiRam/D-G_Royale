@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-comic: "Comic Neue", cursive;
+  --font-mono: "Courier New", monospace;
+}
+
+body {
+  @apply min-h-screen text-white font-sans antialiased;
+  background: radial-gradient(circle at 0% 0%, #4f46e5 0%, transparent 50%), 
+              radial-gradient(circle at 100% 100%, #ec4899 0%, transparent 50%), 
+              #1e1b4b;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+}
+
+.canvas-container {
+  @apply bg-white rounded-xl shadow-[inset_0_0_40px_rgba(0,0,0,0.05)] overflow-hidden;
+}
+
+.word-box {
+  @apply font-mono tracking-[6px] text-2xl font-bold uppercase;
+}
+
+.timer-ring {
+  @apply w-11 h-11 rounded-full border-3 border-white/20 border-t-amber-400 flex items-center justify-center text-sm font-bold;
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 3s linear infinite;
+}
+
